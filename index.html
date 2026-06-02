@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Prime 109 - Steak and Chops</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: Arial, sans-serif;
+}
+
+body{
+    background:#0f0f0f;
+    color:#fff;
+}
+
+/* HERO */
+.hero{
+    height:100vh;
+    background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.85)),
+    url('https://images.unsplash.com/photo-1555939594-58d7cb561ad1') center/cover;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:20px;
+}
+
+.hero h1{
+    font-size:52px;
+    color:#f5c542;
+}
+
+.hero p{
+    margin-top:10px;
+    font-size:18px;
+    color:#ddd;
+}
+
+.btn{
+    margin-top:20px;
+    padding:12px 25px;
+    background:#f5c542;
+    border:none;
+    color:#000;
+    font-weight:bold;
+    border-radius:8px;
+    cursor:pointer;
+    text-decoration:none;
+}
+
+/* NAV */
+nav{
+    position:sticky;
+    top:0;
+    background:#111;
+    display:flex;
+    justify-content:center;
+    gap:20px;
+    padding:15px;
+    flex-wrap:wrap;
+    z-index:1000;
+}
+
+nav a{
+    color:#fff;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+nav a:hover{
+    color:#f5c542;
+}
+
+/* SECTIONS */
+section{
+    padding:60px 20px;
+    max-width:1000px;
+    margin:auto;
+}
+
+h2{
+    color:#f5c542;
+    margin-bottom:20px;
+    text-align:center;
+}
+
+/* MENU */
+.menu{
+    display:grid;
+    grid-template-columns:repeat(auto-fit, minmax(200px,1fr));
+    gap:15px;
+}
+
+.item{
+    background:#1a1a1a;
+    padding:15px;
+    border-radius:10px;
+}
+
+/* REVIEWS */
+.review{
+    background:#1a1a1a;
+    padding:15px;
+    margin-bottom:10px;
+    border-radius:10px;
+}
+
+/* CONTACT */
+.contact{
+    text-align:center;
+    background:#111;
+    padding:30px;
+    border-radius:10px;
+}
+
+.footer{
+    text-align:center;
+    padding:20px;
+    background:#000;
+    color:#777;
+}
+
+/* MOBILE */
+@media(max-width:600px){
+    .hero h1{font-size:32px;}
+}
+</style>
+
+</head>
+
+<body>
+
+<!-- HERO -->
+<div class="hero">
+    <h1>Prime 109</h1>
+    <p>Steak & Chops Fine Dining in Karachi | Rs 3,000 – 9,000 per person</p>
+    <a class="btn" href="#menu">Explore Menu</a>
+</div>
+
+<!-- NAV -->
+<nav>
+    <a href="#overview">Overview</a>
+    <a href="#menu">Menu</a>
+    <a href="#reviews">Reviews</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<!-- OVERVIEW -->
+<section id="overview">
+    <h2>Overview</h2>
+    <p style="text-align:center; color:#ccc;">
+        Prime 109 – Steak and Chops is a premium steakhouse located in DHA Phase 6, Karachi.
+        Known for high-quality steaks, elegant ambiance, and a luxury dining experience.
+        Perfect for fine dining, dates, and special occasions.
+    </p>
+</section>
+
+<!-- MENU -->
+<section id="menu">
+    <h2>Menu Highlights</h2>
+    <div class="menu">
+        <div class="item">Grilled Ribeye Steak</div>
+        <div class="item">Tenderloin Steak</div>
+        <div class="item">Chicken Parmesan</div>
+        <div class="item">BBQ Beef Chops</div>
+        <div class="item">Creamy Mushroom Pasta</div>
+        <div class="item">Molten Lava Cake</div>
+    </div>
+</section>
+
+<!-- REVIEWS -->
+<section id="reviews">
+    <h2>Customer Reviews</h2>
+    <div class="review">⭐ 4.2 - “Best steakhouse experience in Karachi!”</div>
+    <div class="review">⭐ “Perfect ambiance and juicy steaks.”</div>
+    <div class="review">⭐ “A bit expensive but worth it.”</div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+    <h2>About Us</h2>
+    <p style="text-align:center; color:#ccc;">
+        Located at Khayaban-e-Nishat, DHA Phase 6, Prime 109 specializes in premium steaks and gourmet dishes.
+        It offers a modern fine-dining experience with high-quality service.
+    </p>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+    <h2>Contact & Location</h2>
+    <div class="contact">
+        <p><b>Phone:</b> +92 307 0600666</p>
+        <p><b>Address:</b> Shop #1, 13-C Khayaban-e-Nishat, DHA Phase 6, Karachi</p>
+        <p><b>Status:</b> Open · Closes 12 AM</p>
+
+        <a class="btn" href="https://wa.me/923070600666" target="_blank">Order on WhatsApp</a>
+        <a class="btn" href="https://maps.google.com" target="_blank">Get Directions</a>
+    </div>
+</section>
+
+<!-- FOOTER -->
+<div class="footer">
+    © 2026 Prime 109 - Steak and Chops | Premium Steakhouse Karachi
+</div>
+
+</body>
+</html>
